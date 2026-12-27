@@ -18,7 +18,7 @@ outputs:
   comment_body:
     description: The comment body.
 runs:
-  using: 'node24'
+  using: 'node26'
   main: 'dist/index.js'
 branding:
   icon: check-circle
